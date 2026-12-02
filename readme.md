@@ -95,6 +95,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### Security
 
+- [apikeylib](https://github.com/xuningjack/apikeylib) - Android library that signs network requests in a JNI C++ library, keeping the app key and signing logic out of Kotlin and Java code.
 - [Google Tink](https://github.com/tink-crypto/tink-java) - Multi-language cross-platform cryptography library providing secure APIs for common cryptographic tasks.
 
 ### GUI
