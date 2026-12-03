@@ -262,6 +262,8 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [AndroidVille](https://ayusch.com/) - Become a better Android Engineer. A website dedicated to Android Development covering advanced topics such as RxJava, Android Zygote and much more.
 - [Android Stack Weekly](https://canopas.com/tagged/canopas-android-weekly) - A weekly newsletter on new development and updates of Android universe.
 - [Roadmap.sh Android Roadmap](https://roadmap.sh/android) - Community-created Android developer roadmap.
+- [Jetpack Compose State Management Guides](https://techstackgame.com/jetpack-compose-state-management/) - Tutorials on Compose state covering remember vs rememberSaveable, derivedStateOf, side effects, and stability.
+
 
 ### Code examples
 - [Now in Android](https://github.com/android/nowinandroid) - Official sample app demonstrating modern Android development best practices.
