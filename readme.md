@@ -96,6 +96,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 ### Security
 
 - [Google Tink](https://github.com/tink-crypto/tink-java) - Multi-language cross-platform cryptography library providing secure APIs for common cryptographic tasks.
+- [osv-supply-chain-vulnerabilities-mcp](https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp) - Zero-key MCP server for checking Maven and Android dependencies against OSV vulnerability advisories.
 
 ### GUI
 
