@@ -114,7 +114,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Coil](https://github.com/coil-kt/coil) - Image loading for Android backed by Kotlin Coroutines.
 - [Landscapist](https://github.com/skydoves/landscapist) - Image loading for Jetpack Compose and Kotlin Multiplatform with Coil, Glide and Fresco as backends.
 - [Media3 (ExoPlayer)](https://github.com/androidx/media) - Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensible media player for Android.
-- [CameraX](https://developer.android.com/training/camerax) - Jetpack library that makes camera app development easier with consistent API across devices.
+- [CameraX](https://developer.android.com/media/camera/camerax) - Jetpack library that makes camera app development easier with consistent API across devices.
 
 
 ### JSON
@@ -139,6 +139,8 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Android Volley](https://google.github.io/volley/) - Official Android HTTP library that makes networking for easier and faster.
 - [Fast-Android-Networking](https://github.com/amitshekhariitbhu/Fast-Android-Networking) - A Complete Fast Android Networking Library that also support HTTP/2.
 - [Wire](https://github.com/square/wire) - Protocol buffers and gRPC for Kotlin, Java and Kotlin Multiplatform.
+- [Okio](https://github.com/lysine-dev/okio) - Modern I/O library for Kotlin and Java, the foundation of OkHttp and Moshi, with Kotlin Multiplatform support.
+- [Ktorfit](https://github.com/Foso/Ktorfit) - Retrofit-style HTTP client for Kotlin Multiplatform built on Ktor and KSP.
 
 ### Logger
 - [timber](https://github.com/JakeWharton/timber) - A logger with a small, extensible API which provides utility on top of Android's normal Log class.
@@ -170,6 +172,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Ghost in the Droid](https://github.com/ghost-in-the-droid/android-agent) - Python MCP server for AI agent control of Android and iOS devices via ADB and WebDriverAgent.
 - [Droidline](https://github.com/KnifeLemon/Droidline) - Automate real Android phones from Python, Node.js, C# or a CLI over Wi-Fi, without ADB or root.
 - [e2e](https://github.com/e2e-inc/e2e) - End-to-end testing framework for Android and web apps that combines natural-language agent steps with locator-based assertions.
+- [mobile-mcp](https://github.com/mobile-next/mobile-mcp) - MCP server that lets AI agents drive Android and iOS apps on devices, emulators and simulators.
 
 ### Tracking
 
@@ -195,6 +198,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [handsets](https://github.com/elliotgao2/handsets) - Android control CLI that drives devices over ADB with no APK required.
 - [Pidcat](https://github.com/JakeWharton/pidcat) - A colored command-line ADB wrapper that only shows log entries for a specific application package.
 - [scrcpy](https://github.com/Genymobile/scrcpy) - Display and control Android devices connected via USB or TCP/IP.
+- [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - Cross-platform desktop app to display and control Android devices in real time.
 
 
 ### Wireless
@@ -230,7 +234,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 - [AndroidX](https://developer.android.com/jetpack/androidx) - The modern Android development toolkit that replaces the Android Support Library, providing backward-compatible versions of Android framework APIs.
 - [Kotlin Coroutines](https://github.com/Kotlin/kotlinx.coroutines) - Library for asynchronous programming with coroutines and Flow for reactive streams.
-- [WorkManager](https://developer.android.com/topic/libraries/architecture/workmanager) - Schedule deferrable and guaranteed background work with a flexible API.
+- [WorkManager](https://developer.android.com/develop/background-work/background-tasks/persistent) - Schedule deferrable and guaranteed background work with a flexible API.
 - [Paging](https://developer.android.com/topic/libraries/architecture/paging/v3-overview) - Load and display pages of data from a larger dataset with efficient memory usage.
 - [DataStore](https://developer.android.com/topic/libraries/architecture/datastore) - Modern data storage solution using Kotlin coroutines and Flow to replace SharedPreferences.
 - [Arrow](https://github.com/arrow-kt/arrow) - Functional companion to Kotlin's Standard Library with typed functional programming support.
@@ -258,7 +262,6 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Future Studio](https://futurestud.io/tutorials/tag/android) - Extensive Android tutorials on Retrofit, Glide & Gson.
 - [Android Tips & Tricks](https://github.com/nisrulz/android-tips-tricks) - Cheatsheet about tips and tricks for Android Development.
 - [Google Developers Training](https://developer.android.com/courses/) -  Google Developers Official Training page has list of various useful learning resources for beginner as well seasoned developer.
-- [Mindorks](https://mindorks.com/) - Become a complete and happy Android developer.
 - [AndroidVille](https://ayusch.com/) - Become a better Android Engineer. A website dedicated to Android Development covering advanced topics such as RxJava, Android Zygote and much more.
 - [Android Stack Weekly](https://canopas.com/tagged/canopas-android-weekly) - A weekly newsletter on new development and updates of Android universe.
 - [Roadmap.sh Android Roadmap](https://roadmap.sh/android) - Community-created Android developer roadmap.
@@ -273,12 +276,10 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Android Developers Backstage](https://androidbackstage.blogspot.com/) - Is a podcast by and for Android developers. Hosted by developers from the Android engineering team, this show covers topics of interest to Android programmers, with in-depth discussions and interviews with engineers on the Android team at Google.
 - [Android Dialogs](https://www.youtube.com/channel/UCMEmNnHT69aZuaOrE-dF6ug/feed) - Is a video based podcast, where they have bite-sized conversations with people from the Android community.
 - [Talking Kotlin](https://talkingkotlin.com/) - A Podcast on Kotlin and more.
-- [Android Authority](https://www.androidauthority.com/podcast/) - Is a weekly Android podcast hosted by Adam Doud, Joe Hindy, and Jonathan Feist from the Android Authority team.
 
 ### More lists of libraries
 - [Square libraries](https://square.github.io/) - Multiple high quality libraries by square.
 - [Awesome Android @LibHunt](https://android.libhunt.com) - Your go-to Android Toolbox.
-- [Android Store](https://mindorks.com/android/store) - Search Android Libraries, Projects, and Tools.
 
 ## Development Alternatives
 
@@ -303,6 +304,8 @@ My personal recommendation is (for now) to use the Android SDK to build a native
 - [KuiklyUI](https://github.com/Tencent-TDS/KuiklyUI) - Kotlin Multiplatform UI framework supporting Android, iOS, and other platforms.
 - [Kotlin coding challenges](https://github.com/igorwojda/kotlin-coding-challenges) - Set of programming challenges thats helps to improve whiteboard coding and problem-solving skills.
 - [Compose Hot Reload](https://github.com/JetBrains/compose-hot-reload) - Hot reload for Compose Multiplatform, by JetBrains.
+- [SKIE](https://github.com/touchlab/SKIE) - Improves Swift interop of Kotlin Multiplatform code, e.g. for Flows, sealed classes and suspend functions.
+- [Koog](https://github.com/JetBrains/koog) - Kotlin framework by JetBrains for building AI agents, including on Android and Kotlin Multiplatform.
 
 ## Build & Performance
 
@@ -312,6 +315,8 @@ My personal recommendation is (for now) to use the Android SDK to build a native
 - [Booster](https://github.com/didi/booster) - An optimization toolkit for Android applications.
 
 ## Other Awesome Lists
+- [kmp-awesome](https://github.com/terrakok/kmp-awesome) - Curated list of Kotlin Multiplatform libraries and resources.
+
 Other amazingly awesome lists can be found in the [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) list.
 
 ## Contributing
