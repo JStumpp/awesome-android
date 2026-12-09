@@ -312,6 +312,7 @@ My personal recommendation is (for now) to use the Android SDK to build a native
 - [R8](https://developer.android.com/topic/performance/app-optimization/enable-app-optimization) - Default code shrinker and optimizer for Android apps.
 - [ProGuard](https://www.guardsquare.com/proguard) - Open-source Java bytecode optimizer and shrinker for Android apps.
 - [ProGuard Playground](https://playground.proguard.com/) - Interactive online tool for visualizing and testing ProGuard and R8 keep rules.
+- [Stack Trace Deobfuscator](https://freehtmltoapk.com/tools/stack-trace-deobfuscator) - Online tool that retraces R8 and ProGuard obfuscated stack traces with a mapping.txt file, inside the browser.
 - [Booster](https://github.com/didi/booster) - An optimization toolkit for Android applications.
 
 ## Other Awesome Lists
