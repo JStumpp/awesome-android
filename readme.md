@@ -173,6 +173,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Droidline](https://github.com/KnifeLemon/Droidline) - Automate real Android phones from Python, Node.js, C# or a CLI over Wi-Fi, without ADB or root.
 - [e2e](https://github.com/e2e-inc/e2e) - End-to-end testing framework for Android and web apps that combines natural-language agent steps with locator-based assertions.
 - [mobile-mcp](https://github.com/mobile-next/mobile-mcp) - MCP server that lets AI agents drive Android and iOS apps on devices, emulators and simulators.
+- [Revyl](https://github.com/RevylAI/revyl-cli) - CLI and MCP server for running apps and natural-language end-to-end tests on cloud Android emulators and iOS simulators. *Commercial (has free tier)*
 
 ### Tracking
 
