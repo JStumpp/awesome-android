@@ -187,6 +187,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 ### Utility
 - [Byte Buddy](https://bytebuddy.net) - Runtime code generation library with support for Android.
 - [LeakCanary](https://github.com/square/leakcanary) - Catch memory leaks as they occur.
+- [ServiceKeep](https://github.com/xuningjack/ServiceKeep) - Kotlin module that keeps an Android service running with a periodic JobScheduler, a foreground service, and restart on boot, app update, and user unlock.
  
 ### Debugging Tools
 
