@@ -70,6 +70,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Decompose](https://github.com/arkivanov/Decompose) - Kotlin Multiplatform library for breaking down your code into lifecycle-aware business logic components.
 - [Molecule](https://github.com/cashapp/molecule) - Build a StateFlow or Flow stream using Jetpack Compose runtime.
 - [Store](https://github.com/MobileNativeFoundation/Store) - Kotlin Multiplatform library for loading, caching and syncing data with a Flow-based API.
+-  [Voyager](https://github.com/adrielcafe/voyager) - Pragmatic navigation library for Compose Multiplatform.
 
 ### Charts
 
