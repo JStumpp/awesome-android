@@ -223,6 +223,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Google Play Billing](https://developer.android.com/google/play/billing) - Official library for in-app purchases and subscriptions on Google Play.
 - [In-App Updates](https://developer.android.com/guide/playcore/in-app-updates) - Keep your app up to date with flexible and immediate in-app update flows.
 - [In-App Review](https://developer.android.com/guide/playcore/in-app-review) - Prompt users to submit Play Store ratings and reviews without leaving your app.
+- [Tester Exchange](https://testerexchange.com) - Verified 14-day Google Play closed testing with real Android testers, daily UsageStatsManager proof, and MCP/CI automation.
 
 ### Code Quality
 
