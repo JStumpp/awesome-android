@@ -223,6 +223,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Google Play Billing](https://developer.android.com/google/play/billing) - Official library for in-app purchases and subscriptions on Google Play.
 - [In-App Updates](https://developer.android.com/guide/playcore/in-app-updates) - Keep your app up to date with flexible and immediate in-app update flows.
 - [In-App Review](https://developer.android.com/guide/playcore/in-app-review) - Prompt users to submit Play Store ratings and reviews without leaving your app.
+	- [Android 16 KB Check](https://norynta.com/play-16kb-fix/) - Find which library makes your Android app fail Google Play's 16 KB rule.
 
 ### Code Quality
 
