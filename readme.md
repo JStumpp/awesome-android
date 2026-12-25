@@ -199,6 +199,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Pidcat](https://github.com/JakeWharton/pidcat) - A colored command-line ADB wrapper that only shows log entries for a specific application package.
 - [scrcpy](https://github.com/Genymobile/scrcpy) - Display and control Android devices connected via USB or TCP/IP.
 - [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - Cross-platform desktop app to display and control Android devices in real time.
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go) - On-device Android Codex CLI and background virtual display engine with non-root wireless debugging and BYOK multi-provider support.
 
 
 ### Wireless
