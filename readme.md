@@ -267,6 +267,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Roadmap.sh Android Roadmap](https://roadmap.sh/android) - Community-created Android developer roadmap.
 
 ### Code examples
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker Android recipe manager, 7-day meal planner, and kitchen assistant built with Java 11, Room, ViewModels, and Material 3.
 - [Now in Android](https://github.com/android/nowinandroid) - Official sample app demonstrating modern Android development best practices.
 - [Compose Samples](https://github.com/android/compose-samples) - Official sample apps showcasing Jetpack Compose UI toolkit.
 - [Android Architecture Blueprints](https://github.com/android/architecture-samples) - The Android Architecture Blueprints project demonstrates strategies to help solve or avoid common Android problems.
