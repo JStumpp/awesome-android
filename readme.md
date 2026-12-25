@@ -265,6 +265,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [AndroidVille](https://ayusch.com/) - Become a better Android Engineer. A website dedicated to Android Development covering advanced topics such as RxJava, Android Zygote and much more.
 - [Android Stack Weekly](https://canopas.com/tagged/canopas-android-weekly) - A weekly newsletter on new development and updates of Android universe.
 - [Roadmap.sh Android Roadmap](https://roadmap.sh/android) - Community-created Android developer roadmap.
+- [DP to PX Converter](https://thedevtoolset.com/tools/dp-to-px-converter/) - Converts dp and px for every density bucket or a custom DPI, with pixel rounding and Kotlin, Java and Compose snippets.
 
 ### Code examples
 - [Now in Android](https://github.com/android/nowinandroid) - Official sample app demonstrating modern Android development best practices.
