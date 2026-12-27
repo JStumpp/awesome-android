@@ -96,6 +96,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 ### Security
 
 - [Google Tink](https://github.com/tink-crypto/tink-java) - Multi-language cross-platform cryptography library providing secure APIs for common cryptographic tasks.
+	- [App Key Check](https://norynta.com/app-key-check/) - Find API keys left inside your Android app before you publish.
 
 ### GUI
 
