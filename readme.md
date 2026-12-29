@@ -192,6 +192,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 - [Linx](https://github.com/pedrovgs/Lynx) - Show logcat inside the device for debug builds.
 - [Chucker](https://github.com/ChuckerTeam/chucker) - An HTTP inspector for Android & OkHTTP (like Charles but on device).
+- [ProxyLens](https://github.com/robs12134/proxylens) - Open-source Charles Proxy / Proxyman alternative with automated ADB reverse & cert setup, Live Web Inspector, CLI, default-on token redaction, and 33 MCP tools.
 - [Android Debug Database](https://github.com/amitshekhariitbhu/Android-Debug-Database) - Powerful library for debugging databases and shared preferences in Android applications.
 - [Android Debug Bridge - ADB](https://github.com/mzlogin/awesome-adb/blob/master/README.en.md) - A command-line tool to assist in debugging Android-powered devices.
 - [ADB Enhanced](https://github.com/ashishb/adb-enhanced) - A command-line wrapper around ADB for developers, so that, developers don't have to remember esoteric version-dependent commands.
