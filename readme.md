@@ -258,6 +258,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Android Weekly](https://androidweekly.net) - Newsletter with weekly information about Android.
 - [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/) - Generator for icons and other assets.
 - [Device Art Generator](https://developer.android.com/distribute/marketing-tools/device-art-generator) - Wraps app screenshots in real device artwork.
+- [Play Store & Foldable (2027) Screenshot Checker](https://te2sr.com/tools/play-store-screenshot-checker) - Free in-browser validator for Google Play phone, tablet, and April 2027 foldable screenshot specs (1:1, 4:3, 10:16) with local PNG alpha stripping.
 - [Pencil Project](https://pencil.evolus.vn/) - An open source prototyping software.
 - [Future Studio](https://futurestud.io/tutorials/tag/android) - Extensive Android tutorials on Retrofit, Glide & Gson.
 - [Android Tips & Tricks](https://github.com/nisrulz/android-tips-tricks) - Cheatsheet about tips and tricks for Android Development.
