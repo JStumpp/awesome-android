@@ -169,6 +169,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Maestro](https://github.com/mobile-dev-inc/maestro) - Mobile UI testing framework for end-to-end testing with simple YAML-based syntax.
 - [Paparazzi](https://github.com/cashapp/paparazzi) - Render Android screens as images for snapshot testing without a device or emulator.
 - [Roborazzi](https://github.com/takahirom/roborazzi) - Screenshot testing library for Android using Robolectric.
+- [app-store-screenshots](https://github.com/founden-bot/app-store-screenshots) - Local CLI, Fastlane supply plugin, GitHub Action, and MCP server to generate and validate Google Play Phone, 7"/10" tablet, and 1024x500 Feature Graphic screenshots across 80 languages (with RTL & BudouX).
 - [Ghost in the Droid](https://github.com/ghost-in-the-droid/android-agent) - Python MCP server for AI agent control of Android and iOS devices via ADB and WebDriverAgent.
 - [Droidline](https://github.com/KnifeLemon/Droidline) - Automate real Android phones from Python, Node.js, C# or a CLI over Wi-Fi, without ADB or root.
 - [e2e](https://github.com/e2e-inc/e2e) - End-to-end testing framework for Android and web apps that combines natural-language agent steps with locator-based assertions.
