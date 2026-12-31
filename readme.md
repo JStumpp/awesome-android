@@ -265,6 +265,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [AndroidVille](https://ayusch.com/) - Become a better Android Engineer. A website dedicated to Android Development covering advanced topics such as RxJava, Android Zygote and much more.
 - [Android Stack Weekly](https://canopas.com/tagged/canopas-android-weekly) - A weekly newsletter on new development and updates of Android universe.
 - [Roadmap.sh Android Roadmap](https://roadmap.sh/android) - Community-created Android developer roadmap.
+- [Android BLE GATT Error 133](https://shailendraram.com/blog/android-ble-gatt-error-133) - Explains what status 133 means in Android's Bluetooth stack and how to find which failure caused it.
 
 ### Code examples
 - [Now in Android](https://github.com/android/nowinandroid) - Official sample app demonstrating modern Android development best practices.
