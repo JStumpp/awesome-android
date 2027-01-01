@@ -64,6 +64,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Haze](https://github.com/chrisbanes/haze) - Blur and frosted-glass effects for Jetpack Compose and Compose Multiplatform.
 - [SceneView](https://github.com/sceneview/sceneview) - 3D and AR for Jetpack Compose: glTF models, lighting and ARCore placement, built on Google Filament.
 - [Showkase](https://github.com/airbnb/Showkase) - Annotation-processor-based browser for your Jetpack Compose UI elements, colors and typography.
+- [Telephoto](https://github.com/saket/telephoto) - Zoomable images and media building blocks for Jetpack Compose.
 
 ### Architecture
 
@@ -86,6 +87,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [Hilt](https://developer.android.com/training/dependency-injection/hilt-android) - Official dependency injection library built on top of Dagger for Android.
 - [Dagger 2](https://github.com/google/dagger) - A fast dependency injector for Android and Java.
 - [Koin](https://insert-koin.io/) - Lightweight dependency injection framework for Kotlin.
+- [Metro](https://github.com/ZacSweers/metro) - Compile-time dependency injection framework for Kotlin Multiplatform.
 
 ### Game Development
 
@@ -187,6 +189,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### Utility
 - [Byte Buddy](https://bytebuddy.net) - Runtime code generation library with support for Android.
+- [FileKit](https://github.com/vinceglb/FileKit) - File access and native file pickers for Kotlin and Compose Multiplatform.
 - [LeakCanary](https://github.com/square/leakcanary) - Catch memory leaks as they occur.
  
 ### Debugging Tools
@@ -213,6 +216,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### Date & Time
 
+- [Calendar](https://github.com/kizitonwose/Calendar) - Highly customizable calendar for Views, Compose and Compose Multiplatform.
 - [kotlinx-datetime](https://github.com/Kotlin/kotlinx-datetime) - A multiplatform Kotlin library for working with date and time.
 
 ### Payments
@@ -228,6 +232,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 ### Code Quality
 
 - [Detekt](https://github.com/detekt/detekt) - Static code analysis tool for Kotlin with over 200 built-in rules.
+- [Kover](https://github.com/Kotlin/kotlinx-kover) - Official Kotlin code coverage tool by JetBrains.
 - [ktlint](https://github.com/ktlint/ktlint) - Anti-bikeshedding Kotlin linter with built-in formatter.
 - [Spotless](https://github.com/diffplug/spotless) - Code formatter that supports multiple languages and can enforce consistent formatting in builds.
 
@@ -266,6 +271,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 - [AndroidVille](https://ayusch.com/) - Become a better Android Engineer. A website dedicated to Android Development covering advanced topics such as RxJava, Android Zygote and much more.
 - [Android Stack Weekly](https://canopas.com/tagged/canopas-android-weekly) - A weekly newsletter on new development and updates of Android universe.
 - [Roadmap.sh Android Roadmap](https://roadmap.sh/android) - Community-created Android developer roadmap.
+- [Android Skills](https://github.com/android/skills) - Google's official agent skills for Android development.
 
 ### Code examples
 - [Now in Android](https://github.com/android/nowinandroid) - Official sample app demonstrating modern Android development best practices.
@@ -299,6 +305,7 @@ My personal recommendation is (for now) to use the Android SDK to build a native
 - [BeeWare](https://github.com/beeware/toga) - Write native Android apps in Python using Toga and Briefcase.
 - [Flet](https://github.com/flet-dev/flet) - Build Flutter apps using Python.
 - [Kivy](https://github.com/kivy/kivy) - Open source Python framework for Android apps, packaged with Buildozer.
+- [Valdi](https://github.com/Snapchat/Valdi) - Cross-platform UI framework by Snap.
 
 ### Kotlin Multiplatform
 - [Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform) - Jetpack Compose for iOS, Desktop, and Web built on Kotlin Multiplatform.
@@ -307,6 +314,7 @@ My personal recommendation is (for now) to use the Android SDK to build a native
 - [Compose Hot Reload](https://github.com/JetBrains/compose-hot-reload) - Hot reload for Compose Multiplatform, by JetBrains.
 - [SKIE](https://github.com/touchlab/SKIE) - Improves Swift interop of Kotlin Multiplatform code, e.g. for Flows, sealed classes and suspend functions.
 - [Koog](https://github.com/JetBrains/koog) - Kotlin framework by JetBrains for building AI agents, including on Android and Kotlin Multiplatform.
+- [Firebase Kotlin SDK](https://github.com/GitLiveApp/firebase-kotlin-sdk) - Kotlin-first Firebase SDK for Kotlin Multiplatform.
 
 ## Build & Performance
 
@@ -314,6 +322,7 @@ My personal recommendation is (for now) to use the Android SDK to build a native
 - [ProGuard](https://www.guardsquare.com/proguard) - Open-source Java bytecode optimizer and shrinker for Android apps.
 - [ProGuard Playground](https://playground.proguard.com/) - Interactive online tool for visualizing and testing ProGuard and R8 keep rules.
 - [Booster](https://github.com/didi/booster) - An optimization toolkit for Android applications.
+- [Dependency Analysis Gradle Plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) - Detects unused and misdeclared dependencies.
 
 ## Other Awesome Lists
 - [kmp-awesome](https://github.com/terrakok/kmp-awesome) - Curated list of Kotlin Multiplatform libraries and resources.
