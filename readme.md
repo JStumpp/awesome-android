@@ -194,6 +194,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
  
 ### Debugging Tools
 
+- [Brevily Deep Link Checker](https://brevily.com/deep-link-checker) - Free, no-signup Android App Links (`assetlinks.json`) validator and generator.
 - [Linx](https://github.com/pedrovgs/Lynx) - Show logcat inside the device for debug builds.
 - [Chucker](https://github.com/ChuckerTeam/chucker) - An HTTP inspector for Android & OkHTTP (like Charles but on device).
 - [Android Debug Database](https://github.com/amitshekhariitbhu/Android-Debug-Database) - Powerful library for debugging databases and shared preferences in Android applications.
