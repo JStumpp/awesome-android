@@ -62,6 +62,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 - [Jetpack Compose](https://developer.android.com/compose) - Modern toolkit for building native Android UI with declarative Kotlin APIs and Material 3 support.
 - [Haze](https://github.com/chrisbanes/haze) - Blur and frosted-glass effects for Jetpack Compose and Compose Multiplatform.
+- [SceneView](https://github.com/sceneview/sceneview) - 3D and AR for Jetpack Compose: glTF models, lighting and ARCore placement, built on Google Filament.
 - [Showkase](https://github.com/airbnb/Showkase) - Annotation-processor-based browser for your Jetpack Compose UI elements, colors and typography.
 
 ### Architecture
